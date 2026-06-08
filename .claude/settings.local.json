@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s https://repo.maven.apache.org/maven2/io/opentelemetry/instrumentation/opentelemetry-logback-appender-1.0/__TRACKED_VAR__/opentelemetry-logback-appender-1.0-__TRACKED_VAR__.pom)",
+      "Bash(mvn dependency:resolve -U -q)",
+      "Bash(curl -s \"https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-ui/maven-metadata.xml\")",
+      "Bash(curl -s \"https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/3.5.0/spring-boot-dependencies-3.5.0.pom\")",
+      "Bash(curl -s \"https://repo.maven.apache.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.8.17/springdoc-openapi-starter-webmvc-ui-2.8.17.pom\")",
+      "Bash(mvn dependency:get -Dartifact=org.springdoc:springdoc-openapi-starter-webmvc-ui:2.8.17 -q)",
+      "Bash(jar -tf ~/.m2/repository/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.8.17/springdoc-openapi-starter-webmvc-ui-2.8.17.jar)",
+      "Bash(jar -tf ~/.m2/repository/org/springdoc/springdoc-openapi-webmvc-ui/2.8.17/springdoc-openapi-webmvc-ui-2.8.17.jar)",
+      "Bash(mvn dependency:get -Dartifact=org.springdoc:springdoc-openapi-webmvc-ui:2.8.17 -q)",
+      "Bash(jar tf *)",
+      "Bash(xargs -I{} jar tf {})",
+      "Read(//private/tmp/**)",
+      "Bash(jar xf *)",
+      "Bash(javap -c org/springdoc/webmvc/ui/SwaggerWebMvcConfigurer.class)",
+      "Bash(javap -verbose org/springdoc/webmvc/ui/SwaggerWebMvcConfigurer.class)",
+      "Bash(javap -verbose /tmp/org/springdoc/webmvc/ui/SwaggerWebMvcConfigurer.class)",
+      "Bash(curl -s http://localhost:3100/ready)",
+      "Bash(curl -s http://localhost:3100/loki/api/v1/labels)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s http://localhost:8081/actuator)",
+      "Bash(xargs -I{} sh -c 'echo \"=== {} ===\" && jar tf {} | grep -i \"logs\\\\|log_record\\\\|LogRecord\" | head -5')",
+      "Bash(mvn compile *)"
+    ]
+  }
+}

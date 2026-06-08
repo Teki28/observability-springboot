@@ -1,0 +1,9 @@
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/StoreApplication.java
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/config/OpenTelemetryLogConfig.java
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/config/RestClientConfig.java
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/controller/StoreController.java
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/model/BuyRequest.java
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/model/CatalogItem.java
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/model/OrderResponse.java
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/model/SellRequest.java
+/Users/wangdi/Documents/dev/spring-observability/store-service/src/main/java/com/example/store/service/StoreService.java

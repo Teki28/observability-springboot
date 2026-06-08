@@ -1,0 +1,19 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: store-service
+    static_configs:
+      - targets: ['store-service:8080']
+    metrics_path: /actuator/prometheus
+
+  - job_name: bank-service
+    static_configs:
+      - targets: ['bank-service:8081']
+    metrics_path: /actuator/prometheus
+
+  - job_name: stock-service
+    static_configs:
+      - targets: ['stock-service:8082']
+    metrics_path: /actuator/prometheus

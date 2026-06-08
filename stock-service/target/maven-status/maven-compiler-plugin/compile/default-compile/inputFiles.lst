@@ -1,0 +1,7 @@
+/Users/wangdi/Documents/dev/spring-observability/stock-service/src/main/java/com/example/stock/StockApplication.java
+/Users/wangdi/Documents/dev/spring-observability/stock-service/src/main/java/com/example/stock/config/OpenTelemetryLogConfig.java
+/Users/wangdi/Documents/dev/spring-observability/stock-service/src/main/java/com/example/stock/controller/StockController.java
+/Users/wangdi/Documents/dev/spring-observability/stock-service/src/main/java/com/example/stock/model/AddStockRequest.java
+/Users/wangdi/Documents/dev/spring-observability/stock-service/src/main/java/com/example/stock/model/InventoryResponse.java
+/Users/wangdi/Documents/dev/spring-observability/stock-service/src/main/java/com/example/stock/model/RemoveStockRequest.java
+/Users/wangdi/Documents/dev/spring-observability/stock-service/src/main/java/com/example/stock/service/StockService.java
